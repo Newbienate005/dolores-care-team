@@ -34,5 +34,5 @@ Every friend listed carries Dolores's name, so each one needs all of these first
 
 ## Hosting
 - Repo: `Newbienate005/dolores-care-team`, PRIVATE (created Dec 21 at Nathan's yes).
-- Not on GitHub Pages yet, on purpose: the sample caregiver cards would look like real people to families. Replace or remove them first.
+- Dec 21: Nathan chose to put it on Pages so Dolores can view it. A yellow "Draft for review" banner at the top says the caregiver profiles are samples; noindex stays. Remove the banner only when every sample card is a real, vetted caregiver.
 - When ready: make the repo public, then Settings > Pages > Deploy from a branch, `main`, `/ (root)`. Address: https://newbienate005.github.io/dolores-care-team/. `.nojekyll` is included.

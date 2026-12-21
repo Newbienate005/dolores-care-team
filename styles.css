@@ -153,3 +153,6 @@ input[aria-invalid=true]{border-color:#B3261E}
 
 .check{flex-direction:row;align-items:flex-start;gap:12px;font-weight:500;font-size:15px;line-height:1.5}
 .check input{width:22px;height:22px;min-height:0;margin:1px 0 0;padding:0;flex:none;accent-color:var(--accent)}
+
+/* Draft banner (review version only) */
+.draft-banner{background:#FFF1B8;color:#5A4500;border-bottom:1px solid #E6CF6B;text-align:center;font-size:14px;line-height:1.5;padding:10px 16px}
