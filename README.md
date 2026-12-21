@@ -32,5 +32,7 @@ Every friend listed carries Dolores's name, so each one needs all of these first
 3. Remove `<meta name="robots" content="noindex">` from `index.html`.
 4. Read the page once more for the word "nurse": it may only appear where it says we are not nurses.
 
-## Hosting (planned, not done)
-Waiting for Nathan's yes. Suggested repo: `Newbienate005/dolores-care-team`, GitHub Pages from `main`, folder `/ (root)`, which would give https://newbienate005.github.io/dolores-care-team/. `.nojekyll` is included.
+## Hosting
+- Repo: `Newbienate005/dolores-care-team`, PRIVATE (created Dec 21 at Nathan's yes).
+- Not on GitHub Pages yet, on purpose: the sample caregiver cards would look like real people to families. Replace or remove them first.
+- When ready: make the repo public, then Settings > Pages > Deploy from a branch, `main`, `/ (root)`. Address: https://newbienate005.github.io/dolores-care-team/. `.nojekyll` is included.
