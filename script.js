@@ -7,9 +7,17 @@
   const year = field('year');
   if (year) year.textContent = String(new Date().getFullYear());
 
-  // "Ask Dolores about ..." buttons on each caregiver card.
-  document.querySelectorAll('[data-ask]').forEach(a => {
-    a.href = wa('Hello Dolores, I found your website and would like to ask about ' + a.dataset.ask + '.');
+  // WhatsApp-style buttons scroll to the form (Nathan's ask, Dec 22). data-pick fills the caregiver choice.
+  document.querySelectorAll('[data-pick]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const who = field('f-who');
+      if (a.dataset.pick && who) who.value = a.dataset.pick;
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      field('contact').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+      field('f-name').focus({ preventScroll: true });
+      if (history.replaceState) history.replaceState(null, '', '#contact');
+    });
   });
 
   const form = field('callForm');
