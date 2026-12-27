@@ -158,3 +158,6 @@ input[aria-invalid=true]{border-color:#B3261E}
 
 /* Draft banner (review version only) */
 .draft-banner{background:#FFF1B8;color:#5A4500;border-bottom:1px solid #E6CF6B;text-align:center;font-size:14px;line-height:1.5;padding:10px 16px}
+
+/* Spam trap for the admin app: hidden from people, left empty by them. */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
